@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+.controls button {
+  margin: 5px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button.start {
+  background: #198754;
+  color: white;
+}
+
+button.pause {
+  background: #ffc107;
+  color: black;
+}
+
+button.reset {
+  background: #dc3545;
+  color: white;
+}
+
+.queue {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.doc {
+  background: #d1e7dd;
+  border: 2px solid #0f5132;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+.printer {
+  margin: 20px 0;
+  padding: 15px;
+  border-radius: 10px;
+  background: #e2e3e5;
+  border: 2px solid #adb5bd;
+  width: 250px;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.printer.busy {
+  background: #f8d7da;
+  border-color: #842029;
+}
+
+.printer.idle {
+  background: #d1e7dd;
+  border-color: #0f5132;
+}
+
+#log {
+  margin-top: 20px;
+  background: white;
+  border: 1px solid #ccc;
+  width: 80%;
+  height: 200px;
+  overflow-y: auto;
+  padding: 10px;
+  border-radius: 8px;
+}
